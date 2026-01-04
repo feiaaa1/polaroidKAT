@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from "react";
+import React, { useState } from "react";
 import RetroCamera from "./components/RetroCamera";
 import PolaroidPhoto from "./components/PolaroidPhoto";
 import Snowfall from "./components/Snowfall";

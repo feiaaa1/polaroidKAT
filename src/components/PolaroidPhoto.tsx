@@ -11,7 +11,7 @@ const PolaroidPhoto: React.FC<PolaroidPhotoProps> = ({
 	photo,
 	onDragEnd,
 }: PolaroidPhotoProps) => {
-	const handleDragEnd = (event: any, info: any) => {
+	const handleDragEnd = (_event: any, info: any) => {
 		onDragEnd(photo.id, photo.x + info.offset.x, photo.y + info.offset.y);
 	};
 
